@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Check-out &amp; hóa đơn | HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="reception" data-active="checkout.html" data-page="checkout">
+    <div id="app">
+      <div class="pagehead"><h1>Check-out &amp; hóa đơn</h1></div>
+      <div data-checkout>
+        <form class="card mb booking-search" action="checkout.html">
+          <input type="search" name="q" aria-label="Mã đặt phòng, khách hoặc số phòng" placeholder="Mã đặt phòng, khách hoặc số phòng" />
+          <button class="btn">Tìm</button>
+        </form>
+        <div data-message class="notice mb" role="status" hidden></div>
+        <div data-checkout-content aria-live="polite">Đang tải lượt lưu trú…</div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/booking-reception.js?v=checkout-1"></script>
+  </body>
+</html>

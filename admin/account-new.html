@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tạo tài khoản nhân viên – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="admin" data-active="account-new.html" data-page="account-new">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Tạo tài khoản nhân viên</h1>
+          <div class="mute"></div>
+        </div>
+        <div></div>
+      </div>
+      <form class="card" id="accountForm">
+        <div class="notice mb" data-api-message hidden role="status"></div>
+        <div class="grid g2">
+          <div class="f">
+            <label for="accountName">Họ và tên</label>
+            <input id="accountName" name="full_name" maxlength="150" autocomplete="off" required />
+          </div>
+          <div class="f">
+            <label for="accountEmail">Email</label>
+            <input id="accountEmail" name="email" type="email" maxlength="255" autocomplete="off" required />
+          </div>
+          <div class="f">
+            <label for="accountRole">Vai trò</label>
+            <select id="accountRole" name="role" required>
+              <option value="receptionist">Lễ tân</option>
+              <option value="staff">Nhân viên dịch vụ</option>
+              <option value="manager">Quản lý</option>
+            </select>
+          </div>
+          <div class="f">
+            <label for="accountPhone">Điện thoại</label>
+            <input id="accountPhone" name="phone" type="tel" maxlength="30" autocomplete="off" />
+          </div>
+          <div class="f">
+            <label for="accountPassword">Mật khẩu ban đầu</label>
+            <input id="accountPassword" name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required />
+          </div>
+        </div>
+        <div class="row">
+          <button class="btn" type="submit" disabled>Tạo tài khoản</button>
+          <a class="btn ghost" href="accounts.html">Danh sách tài khoản</a>
+        </div>
+      </form>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/auth-admin.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

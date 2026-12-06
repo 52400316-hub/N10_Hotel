@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tài khoản nhân viên – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="admin" data-active="accounts.html" data-page="accounts">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Tài khoản nhân viên</h1>
+          <div class="mute">Tạo tài khoản và gán vai trò</div>
+        </div>
+        <div><a class="btn" href="account-new.html">+ Tạo tài khoản</a></div>
+      </div>
+      <div class="card">
+        <div class="notice" id="accountsMessage" hidden></div>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>Họ tên</th>
+                <th>Email</th>
+                <th>Vai trò</th>
+                <th>Tạo lúc</th>
+                <th>Trạng thái</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="accountsTable">
+              <tr><td colspan="6">Đang tải dữ liệu...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="notice mt n-info">
+        Quản lý trạng thái tài khoản và hỗ trợ khôi phục mật khẩu tại đây.
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/auth-admin.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

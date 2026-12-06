@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kết quả tìm phòng – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=search-rooms-5" />
+  </head>
+  <body data-role="customer" data-active="search.html" data-page="search" data-public="1">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Kết quả tìm phòng</h1>
+          <div class="mute">Chọn ngày và số khách để xem phòng còn trống.</div>
+        </div>
+        <div></div>
+      </div>
+      <div class="card mb">
+        <form action="search.html" class="grid g4" style="align-items: end">
+          <div class="f">
+            <label>Ngày nhận phòng</label>
+            <input type="date" value="" placeholder="" />
+          </div>
+          <div class="f">
+            <label>Ngày trả phòng</label>
+            <input type="date" value="" placeholder="" />
+          </div>
+          <div class="f">
+            <label>Loại phòng</label>
+            <select>
+              <option>Tất cả</option>
+              <option>Standard</option>
+              <option>Deluxe</option>
+              <option>Family</option>
+              <option>Suite</option>
+            </select>
+          </div>
+          <div class="f">
+            <label>Số khách</label>
+            <input type="number" value="2" placeholder="" min="1" />
+          </div>
+          <div class="f" style="grid-column: 1/-1; margin: 0">
+            <button class="btn gold">Tìm phòng</button>
+          </div>
+        </form>
+      </div>
+      <div class="notice n-info" data-search-status>
+        Số phòng còn lại được tính theo toàn bộ khoảng ngày bạn chọn, gồm cả các giữ chỗ còn hiệu
+        lực. Bạn cần đăng nhập khi bấm "Đặt ngay".
+      </div>
+      <div class="grid room-results-grid" data-live-rooms></div>
+   </div>
+    <script src="../assets/app.js?v=auth-header-2?v=search-rooms-2"></script>
+    <script src="../assets/customer-catalog.js?v=search-rooms-7"></script>
+  </body>
+</html>

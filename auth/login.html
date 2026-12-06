@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Đăng nhập – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body data-role="auth" data-active="" data-page="login">
+    <div id="app">
+      <div class="center">
+        <div class="authbox">
+          <div class="brand mb" style="font-size: 26px; text-align: center">Hotel<b>UP</b></div>
+          <div class="card">
+            <h2>Đăng nhập</h2>
+            <p class="mute small">
+              Hệ thống tự chuyển bạn đến trang phù hợp với vai trò của tài khoản.
+            </p>
+            <div id="err" class="notice n-warn" hidden>Email hoặc mật khẩu không đúng.</div>
+            <form id="loginForm">
+              <div class="f">
+                <label>Email</label>
+                <input type="email" value="" placeholder="ten@email.com" id="email" required />
+              </div>
+              <div class="f">
+                <label>Mật khẩu</label>
+                <input type="password" value="" placeholder="" id="pw" required />
+              </div>
+              <button class="btn block" type="submit">Đăng nhập</button>
+            </form>
+            <p class="small mt" style="text-align: center">
+              Chưa có tài khoản?
+              <a href="register.html">Đăng ký</a>
+              ·
+              <a href="../customer/home.html">Xem phòng (không cần đăng nhập)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>window.HOTELUP_API_AUTH = true;</script><script src="../assets/app.js?v=auth-header-2"></script>
+    <script src="../assets/auth-admin.js"></script>
+  </body>
+</html>

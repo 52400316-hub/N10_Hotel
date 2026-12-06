@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lịch sử đặt phòng – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body data-role="customer" data-active="booking-history.html" data-page="booking-history">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Đặt phòng của tôi</h1>
+        </div>
+      </div>
+      <div class="card">
+        <div class="notice n-warn mb" data-booking-message role="alert" hidden></div>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Mã</th><th>Loại phòng</th><th>Nhận / Trả</th><th>Tổng tiền</th><th>Trạng thái</th><th>Thao tác</th></tr></thead>
+            <tbody data-bookings aria-live="polite"><tr><td colspan="6">Đang tải đặt phòng...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=invoice-payment-layout-4"></script>
+    <script src="../assets/booking-reception.js?v=booking-workflow-6" defer></script>
+  </body>
+</html>

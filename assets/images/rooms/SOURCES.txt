@@ -1,0 +1,26 @@
+﻿Pexels stock photo references used for the local room gallery.
+
+All local images are JPEG downloads from images.pexels.com. Remote URLs are also exposed by backend/api/room_types.php as image_fallbacks for browser fallback if a local asset is missing.
+
+Standard:
+- standard-1.jpg: https://www.pexels.com/photo/14917460/
+- standard-2.jpg: https://www.pexels.com/photo/28347477/
+- standard-3.jpg: https://www.pexels.com/photo/5461604/
+- standard-4.jpg: https://www.pexels.com/photo/40756967/
+Deluxe:
+- deluxe-1.jpg: https://www.pexels.com/photo/32764943/
+- deluxe-2.jpg: https://www.pexels.com/photo/4890676/
+- deluxe-3.jpg: https://www.pexels.com/photo/18161059/
+- deluxe-4.jpg: https://www.pexels.com/photo/36417658/
+Family:
+- family-1.jpg: https://www.pexels.com/photo/14021931/
+- family-2.jpg: https://www.pexels.com/photo/27638174/
+- family-3.jpg: https://www.pexels.com/photo/9696595/
+- family-4.jpg: https://www.pexels.com/photo/34909685/
+Suite:
+- suite-1.jpg: https://www.pexels.com/photo/19425327/
+- suite-2.jpg: https://www.pexels.com/photo/18801079/
+- suite-3.jpg: https://www.pexels.com/photo/31837901/
+- suite-4.jpg: https://www.pexels.com/photo/8089196/
+
+Source: Pexels, free stock photo library. See https://www.pexels.com/license/ for license terms.

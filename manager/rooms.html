@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Phòng riêng lẻ – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="manager" data-active="rooms.html" data-page="rooms">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Quản lý phòng riêng lẻ</h1>
+          <div class="mute"></div>
+        </div>
+        <div></div>
+      </div>
+      <div class="grid split">
+        <div class="card">
+          <div class="tw">
+            <table>
+              <thead>
+                <tr>
+                  <th>Số phòng</th>
+                  <th>Tầng</th>
+                  <th>Loại phòng</th>
+                  <th>Trạng thái</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="roomsBody"><tr><td colspan="5">Đang tải dữ liệu...</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2 id="roomFormTitle">Thêm phòng</h2>
+          <div class="row">
+            <div class="f">
+              <label>Số phòng</label>
+              <input type="text" id="roomNumber" placeholder="Ví dụ: 305" />
+            </div>
+            <div class="f">
+              <label>Tầng</label>
+              <input type="number" id="roomFloor" min="1" placeholder="Ví dụ: 3" />
+            </div>
+          </div>
+          <div class="f">
+            <label>Loại phòng</label>
+            <select id="roomType"><option value="">-- Chọn loại phòng --</option></select>
+          </div>
+          <div class="f">
+            <label>Trạng thái vận hành</label>
+            <select id="roomStatus"><option>Sẵn sàng</option><option>Đang có khách</option><option>Chờ dọn dẹp</option><option>Bảo trì</option></select>
+          </div>
+          <div class="row"><button class="btn" id="saveRoomBtn" type="button">Thêm phòng</button><button class="btn ghost" id="resetRoomBtn" type="button">Làm mới</button></div><div class="small" id="roomMsg" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/manager-crud.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+Service photography downloaded from Pexels and stored locally as JPEG files.
+
+housekeeping.jpg: https://www.pexels.com/photo/housekeeper-changing-bedding-in-hotel-room-9462743/ (Liliana Drew)
+laundry.jpg: https://www.pexels.com/photo/person-holding-a-stack-of-white-towels-6466227/ (cottonbro studio)
+room-service.jpg: https://www.pexels.com/photo/person-serving-order-on-hotel-room-service-6466289/ (cottonbro studio)
+shuttle.jpg: https://www.pexels.com/photo/transportation-van-with-wheelchair-access-and-driver-35831390/ (DΛVΞ GΛRCIΛ)
+License details: https://www.pexels.com/license/

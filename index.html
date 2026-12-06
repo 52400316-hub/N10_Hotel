@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HotelUP – Hệ thống Quản lý Khách sạn</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body><div id="sessionbar" style="position:fixed;right:24px;top:16px;z-index:5"></div>
+    <div class="wrap">
+      <h1>HotelUP – Hệ thống Quản lý Khách sạn</h1>
+      <p class="mute">
+        Bắt đầu từ
+        <a href="auth/login.html">Đăng nhập</a>
+        hoặc
+        <a href="customer/home.html">Trang chủ khách</a>
+        .
+      </p>
+      <div class="card mb">
+        <h2>Chung (xác thực) · 3 chức năng</h2>
+        <ul>
+          <li>
+            #01
+            <a href="auth/login.html">Đăng nhập</a>
+            <span class="small mute">auth/login.html</span>
+          </li>
+          <li>
+            #02
+            <a href="auth/register.html">Đăng ký</a>
+            <span class="small mute">auth/register.html</span>
+          </li>
+          <li>
+            #03
+            <a href="auth/change-password.html">Đổi mật khẩu lần đầu</a>
+            <span class="small mute">auth/change-password.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Customer (khách hàng) · 14 chức năng</h2>
+        <ul>
+          <li>
+            #04
+            <a href="customer/home.html">Trang chủ</a>
+            <span class="small mute">customer/home.html</span>
+          </li>
+          <li>
+            #05
+            <a href="customer/search.html">Kết quả tìm phòng</a>
+            <span class="small mute">customer/search.html</span>
+          </li>
+          <li>
+            #06
+            <a href="customer/room-detail.html">Chi tiết loại phòng</a>
+            <span class="small mute">customer/room-detail.html</span>
+          </li>
+          <li>
+            #07
+            <a href="customer/booking-new.html">Tạo đặt phòng</a>
+            <span class="small mute">customer/booking-new.html</span>
+          </li>
+          <li>
+            #08
+            <a href="customer/booking-success.html">Đặt phòng thành công</a>
+            <span class="small mute">customer/booking-success.html</span>
+          </li>
+          <li>
+            #09
+            <a href="customer/booking-history.html">Lịch sử đặt phòng</a>
+            <span class="small mute">customer/booking-history.html</span>
+          </li>
+          <li>
+            #10
+            <a href="customer/booking-detail.html">Chi tiết đặt phòng</a>
+            <span class="small mute">customer/booking-detail.html</span>
+          </li>
+          <li>
+            #11
+            <a href="customer/pre-checkin.html">Pre-check-in</a>
+            <span class="small mute">customer/pre-checkin.html</span>
+          </li>
+          <li>
+            #12
+            <a href="customer/services.html">Danh mục dịch vụ</a>
+            <span class="small mute">customer/services.html</span>
+          </li>
+          <li>
+            #13
+            <a href="customer/service-request.html">Gửi yêu cầu dịch vụ</a>
+            <span class="small mute">customer/service-request.html</span>
+          </li>
+          <li>
+            #14
+            <a href="customer/service-tracking.html">Theo dõi yêu cầu dịch vụ</a>
+            <span class="small mute">customer/service-tracking.html</span>
+          </li>
+          <li>
+            #15
+            <a href="customer/invoice.html">Hóa đơn của tôi</a>
+            <span class="small mute">customer/invoice.html</span>
+          </li>
+          <li>
+            #16
+            <a href="customer/profile.html">Hồ sơ cá nhân</a>
+            <span class="small mute">customer/profile.html</span>
+          </li>
+          <li>
+            #17
+            <a href="customer/notifications.html">Thông báo</a>
+            <span class="small mute">customer/notifications.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Receptionist (lễ tân) · 7 chức năng</h2>
+        <ul>
+          <li>
+            #18
+            <a href="reception/dashboard.html">Tổng quan lễ tân</a>
+            <span class="small mute">reception/dashboard.html</span>
+          </li>
+          <li>
+            #19
+            <a href="reception/booking-lookup.html">Tra cứu đặt phòng</a>
+            <span class="small mute">reception/booking-lookup.html</span>
+          </li>
+          <li>
+            #20
+            <a href="reception/booking-edit.html">Tạo / sửa / hủy đặt phòng</a>
+            <span class="small mute">reception/booking-edit.html</span>
+          </li>
+          <li>
+            #21
+            <a href="reception/checkin.html">Check-in</a>
+            <span class="small mute">reception/checkin.html</span>
+          </li>
+          <li>
+            #22
+            <a href="reception/service-assign.html">Phân công yêu cầu dịch vụ</a>
+            <span class="small mute">reception/service-assign.html</span>
+          </li>
+          <li>
+            #23
+            <a href="reception/checkout.html">Check-out & hóa đơn</a>
+            <span class="small mute">reception/checkout.html</span>
+          </li>
+          <li>
+            #24
+            <a href="reception/payment.html">Thanh toán tại quầy</a>
+            <span class="small mute">reception/payment.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Service Staff (nhân viên dịch vụ) · 3 chức năng</h2>
+        <ul>
+          <li>
+            #25
+            <a href="service/tasks.html">Công việc được giao</a>
+            <span class="small mute">service/tasks.html</span>
+          </li>
+          <li>
+            #26
+            <a href="service/task-update.html">Cập nhật yêu cầu</a>
+            <span class="small mute">service/task-update.html</span>
+          </li>
+          <li>
+            #27
+            <a href="service/room-cleaning.html">Vệ sinh phòng</a>
+            <span class="small mute">service/room-cleaning.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Manager (quản lý) · 6 chức năng</h2>
+        <ul>
+          <li>
+            #28
+            <a href="manager/reports.html">Báo cáo thống kê</a>
+            <span class="small mute">manager/reports.html</span>
+          </li>
+          <li>
+            #29
+            <a href="manager/room-board.html">Tình trạng phòng</a>
+            <span class="small mute">manager/room-board.html</span>
+          </li>
+          <li>
+            #30
+            <a href="manager/room-types.html">Loại phòng</a>
+            <span class="small mute">manager/room-types.html</span>
+          </li>
+          <li>
+            #31
+            <a href="manager/rooms.html">Phòng riêng lẻ</a>
+            <span class="small mute">manager/rooms.html</span>
+          </li>
+          <li>
+            #32
+            <a href="manager/services.html">Danh mục dịch vụ</a>
+            <span class="small mute">manager/services.html</span>
+          </li>
+          <li>
+            #33
+            <a href="manager/guests.html">Hồ sơ khách hàng</a>
+            <span class="small mute">manager/guests.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Admin (quản trị) · 3 chức năng</h2>
+        <ul>
+          <li>
+            #34
+            <a href="admin/accounts.html">Tài khoản nhân viên</a>
+            <span class="small mute">admin/accounts.html</span>
+          </li>
+          <li>
+            #35
+            <a href="admin/account-new.html">Tạo tài khoản nhân viên</a>
+            <span class="small mute">admin/account-new.html</span>
+          </li>
+          <li>
+            #36
+            <a href="admin/audit-logs.html">Nhật ký thao tác</a>
+            <span class="small mute">admin/audit-logs.html</span>
+          </li>
+        </ul>
+      </div>
+      <div class="card mb">
+        <h2>Dùng chung cho nhân viên · 2 chức năng</h2>
+        <ul>
+          <li>
+            #37
+            <a href="staff/profile.html">Hồ sơ cá nhân (nhân viên)</a>
+            <span class="small mute">staff/profile.html</span>
+          </li>
+          <li>
+            #38
+            <a href="staff/notifications.html">Thông báo (nhân viên)</a>
+            <span class="small mute">staff/notifications.html</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  <script>
+fetch('backend/api/auth.php',{credentials:'same-origin'}).then(r=>r.json()).then(x=>{var e=document.getElementById('sessionbar');if(x.user){var links={customer:'customer/booking-history.html',receptionist:'reception/dashboard.html',manager:'manager/reports.html',staff:'service/tasks.html',admin:'admin/accounts.html'};e.innerHTML='<b>'+x.user.full_name+'</b> &middot; <a href="'+(links[x.user.role]||'customer/home.html')+'">HotelUP</a> &middot; <a href="customer/booking-history.html">L\u1ecbch s\u1eed \u0111\u1eb7t ph\u00f2ng</a> &middot; <a href="customer/service-tracking.html">Y\u00eau c\u1ea7u d\u1ecbch v\u1ee5</a> &middot; <a href="customer/invoice.html">H\u00f3a \u0111\u01a1n</a> &middot; <a href="customer/notifications.html">Th\u00f4ng b\u00e1o</a> &middot; <a href="customer/profile.html">H\u1ed3 s\u01a1</a> &middot; <a href="#" id="out">\u0110\u0103ng xu\u1ea5t</a>';document.getElementById('out').onclick=function(ev){ev.preventDefault();fetch('backend/api/auth.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':x.csrf},body:JSON.stringify({action:'logout'})}).finally(()=>location.reload())}}else e.innerHTML='<a href="auth/login.html">\u0110\u0103ng nh\u1eadp</a> &middot; <a href="auth/register.html">\u0110\u0103ng k\u00fd</a>'}).catch(()=>{});
+</script></body>
+</html>

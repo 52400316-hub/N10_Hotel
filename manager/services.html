@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Danh mục dịch vụ – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="manager" data-active="services.html" data-page="services">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Quản lý danh mục dịch vụ</h1>
+          <div class="mute"></div>
+        </div>
+        <div></div>
+      </div>
+      <div class="grid split">
+        <div class="card">
+          <div class="tw">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ảnh</th>
+                  <th>Dịch vụ</th>
+                  <th>Đơn giá</th>
+                  <th>Trạng thái</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="servicesBody"><tr><td colspan="5">Đang tải dữ liệu...</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2 id="serviceFormTitle">Thêm dịch vụ</h2>
+          <div class="f">
+            <label>Tên dịch vụ</label>
+            <input type="text" id="svcName" value="" placeholder="" />
+          </div>
+          <div class="f">
+            <label>Mô tả</label>
+            <textarea rows="3" id="svcDesc" placeholder="Mô tả chi tiết dịch vụ"></textarea>
+          </div>
+          <div class="row">
+            <div class="f">
+              <label>Đơn giá</label>
+              <input type="number" id="svcPrice" value="" placeholder="" />
+            </div>
+            <div class="f">
+              <label>Trạng thái</label>
+              <select id="svcStatus"><option>Đang cung cấp</option><option>Tạm ngừng</option></select>
+            </div>
+          </div>
+          <div class="f" id="catalogImageEditor" data-max="1">
+            <label>Ảnh minh họa dịch vụ</label>
+            <input type="file" id="imgFile" accept="image/jpeg,image/png,image/webp,image/gif" />
+            <div class="small mute">Chọn 1 ảnh từ máy. Ảnh hiện trên thẻ dịch vụ ở trang khách hàng (Dịch vụ khách sạn).</div>
+            <div class="thumbs" id="imgThumbs"></div>
+            <button class="btn ghost sm" id="restoreCatalogImages" type="button" hidden>Dùng ảnh mặc định</button>
+            <div class="small" id="imgMsg" aria-live="polite"></div>
+          </div>
+          <div class="row"><button class="btn" id="saveServiceBtn" type="button">Thêm dịch vụ</button><button class="btn ghost" id="resetServiceBtn" type="button">Làm mới</button></div><div class="small" id="serviceMsg" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/manager-crud.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

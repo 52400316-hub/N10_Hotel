@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vệ sinh phòng – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="service" data-active="room-cleaning.html" data-page="room-cleaning">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Vệ sinh phòng</h1>
+          <div class="mute">Các phòng đang chờ dọn dẹp</div>
+        </div>
+        <div></div>
+      </div>
+      <div class="card">
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>Phòng</th>
+                <th>Tầng</th>
+                <th>Công việc</th>
+                <th>Lịch dọn</th>
+                <th>Trạng thái</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody data-cleaning-rows>
+              <tr><td colspan="6">Đang tải…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="notice mt n-info">
+        Chỉ xác nhận “Sẵn sàng” khi phòng đã được kiểm tra và đáp ứng điều kiện phục vụ lượt khách
+        tiếp theo.
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/service-manager.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

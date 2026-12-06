@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Theo dõi yêu cầu dịch vụ – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body data-role="customer" data-active="service-tracking.html" data-page="service-tracking">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Yêu cầu dịch vụ của tôi</h1>
+          <div class="mute"></div>
+        </div>
+        <div></div>
+      </div>
+      <div class="card">
+        <div class="tw">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Dịch vụ</th>
+                <th>Gửi lúc</th>
+                <th>Trạng thái</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-service-rows><td colspan="5">Đang tải…</td></tr>
+              <!--<tr>
+                <td>SR-0192</td>
+                <td>Dọn phòng</td>
+                <td>09:05 hôm nay</td>
+                <td><span class="badge b-info">Đang xử lý</span></td>
+                <td><span class="small mute">Liên hệ lễ tân để hủy</span></td>
+              </tr>-->
+              <tr>
+                <td>SR-0185</td>
+                <td>Xe đưa đón</td>
+                <td>Hôm qua</td>
+                <td><span class="badge b-ok">Hoàn thành</span></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>SR-0180</td>
+                <td>Ăn uống</td>
+                <td>Hôm qua</td>
+                <td><span class="badge b-bad">Đã hủy</span></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=auth-header-2"></script>
+    <script src="../assets/service-manager.js?v=assignment-state-2"></script>
+  </body>
+</html>

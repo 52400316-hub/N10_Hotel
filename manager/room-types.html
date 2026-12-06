@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loại phòng – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="manager" data-active="room-types.html" data-page="room-types">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Quản lý loại phòng</h1>
+          <div class="mute"></div>
+        </div>
+        <div></div>
+      </div>
+      <div class="grid split">
+        <div class="card">
+          <div class="tw">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ảnh</th>
+                  <th>Loại phòng</th>
+                  <th>Sức chứa</th>
+                  <th>Đơn giá</th>
+                  <th>Số phòng</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="roomTypesBody"><tr><td colspan="6">Đang tải dữ liệu...</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2 id="typeFormTitle">Thêm loại phòng</h2>
+          <div class="f">
+            <label>Tên loại phòng</label>
+            <input type="text" id="typeName" value="" placeholder="" />
+          </div>
+          <div class="row">
+            <div class="f">
+              <label>Sức chứa</label>
+              <input type="number" id="typeCap" value="" placeholder="" />
+            </div>
+            <div class="f">
+              <label>Đơn giá / đêm</label>
+              <input type="number" id="typePrice" value="" placeholder="" />
+            </div>
+          </div>
+          <div class="f">
+            <label>Tiện ích</label>
+            <textarea rows="3" id="typeAmenities" placeholder="Ví dụ: Wi-Fi, minibar, bồn tắm"></textarea>
+          </div>
+          <div class="f" id="catalogImageEditor" data-max="5">
+            <label>Ảnh minh họa phòng (tối đa 5 ảnh)</label>
+            <input type="file" id="imgFile" accept="image/jpeg,image/png,image/webp,image/gif" multiple />
+            <div class="small mute">Chọn ảnh từ máy (JPG, PNG, WEBP, GIF). Ảnh đầu tiên là ảnh đại diện ở trang chủ / tìm phòng; các ảnh còn lại hiện trong trang chi tiết phòng.</div>
+            <div class="thumbs" id="imgThumbs"></div>
+            <button class="btn ghost sm" id="restoreCatalogImages" type="button" hidden>Dùng ảnh mặc định</button>
+            <div class="small" id="imgMsg" aria-live="polite"></div>
+          </div>
+          <div class="row"><button class="btn" id="saveTypeBtn" type="button">Thêm loại phòng</button><button class="btn ghost" id="resetTypeBtn" type="button">Làm mới</button></div><div class="small" id="typeMsg" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/manager-crud.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

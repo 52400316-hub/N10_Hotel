@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Báo cáo thống kê – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="manager" data-active="reports.html" data-page="reports">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Báo cáo thống kê</h1>
+          <div class="mute">Tỷ lệ lấp đầy và doanh thu</div>
+        </div>
+        <form class="row" data-report-filter>
+          <label>Từ <input type="date" name="from" data-from required></label>
+          <label>Đến <input type="date" name="to" data-to required></label>
+          <button class="btn" type="submit">Xem báo cáo</button>
+        </form>
+      </div>
+      <div class="notice n-warn mb" data-report-message role="status" hidden></div>
+      <div class="grid g2 mb">
+        <div class="card stat"><div class="l">Tỷ lệ lấp đầy theo đêm đặt</div><div class="v" data-report="occupancy">—</div></div>
+        <div class="card stat">
+          <div class="l">Tiền phòng trên hóa đơn</div>
+          <div class="v" data-report="room-revenue">—</div>
+          <div class="small mute"></div>
+        </div>
+        <div class="card stat">
+          <div class="l">Tiền dịch vụ trên hóa đơn</div>
+          <div class="v" data-report="service-revenue">—</div>
+          <div class="small mute"></div>
+        </div>
+      </div>
+      <div class="grid g2 mb"><div class="card stat"><div class="l">Tổng doanh thu đã lập hóa đơn</div><div class="v" data-report="total-revenue">—</div></div><div class="card stat"><div class="l">Tiền đã thu</div><div class="v" data-report="collected-revenue">—</div></div></div>
+      <div class="card mt"><h2>Khách đang lưu trú</h2><div class="tw"><table><thead><tr><th>Mã đặt phòng</th><th>Khách</th><th>Điện thoại</th><th>Phòng</th><th>Thời gian</th></tr></thead><tbody data-guest-rows><tr><td colspan="5">Đang tải…</td></tr></tbody></table></div></div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/service-manager.js?v=hotelup-internal-1"></script>
+  </body>
+</html>

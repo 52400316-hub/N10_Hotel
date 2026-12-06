@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gửi yêu cầu dịch vụ – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body data-role="customer" data-active="services.html" data-page="service-request">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Gửi yêu cầu dịch vụ</h1>
+          <div class="mute">Chọn lượt lưu trú hợp lệ và dịch vụ bạn cần</div>
+        </div>
+      </div>
+      <div class="card" style="max-width: 760px">
+        <div class="f">
+          <label for="serviceSelect">Dịch vụ</label>
+          <select id="serviceSelect" data-service><option value="">Đang tải dịch vụ...</option></select>
+        </div>
+        <div class="row">
+          <div class="f">
+            <label for="bookingSelect">Phòng / lượt lưu trú</label>
+            <select id="bookingSelect" data-booking><option value="">Đang tải lượt lưu trú...</option></select>
+          </div>
+          <div class="f">
+            <label for="quantityInput">Số lượng</label>
+            <input id="quantityInput" data-quantity type="number" min="1" max="50" value="1" />
+          </div>
+        </div>
+        <div class="f">
+          <label for="preferredTime">Thời gian mong muốn</label>
+          <input id="preferredTime" data-preferred-time type="time" value="16:00" />
+        </div>
+        <div class="f">
+          <label for="requestNotes">Ghi chú</label>
+          <textarea id="requestNotes" data-notes rows="3" placeholder="Ví dụ: giặt khô áo vest"></textarea>
+        </div>
+        <div class="notice n-warn" data-service-cost aria-live="polite">Chọn dịch vụ để xem thông tin chi phí.</div>
+        <button class="btn" data-send-request type="button" disabled>Gửi yêu cầu</button>
+        <a class="btn ghost" href="services.html">Hủy</a>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=auth-header-2"></script>
+    <script src="../assets/service-manager.js?v=assignment-state-2?v=service-request-submit-4"></script>
+  </body>
+</html>

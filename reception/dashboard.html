@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tổng quan lễ tân – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="reception" data-active="dashboard.html" data-page="dashboard">
+    <div id="app">
+      <div class="pagehead">
+        <div><h1>Tổng quan lễ tân</h1><div class="mute" data-today></div></div>
+      </div>
+      <div class="grid g4 mb">
+        <section class="card stat"><div class="l">Check-in hôm nay</div><div class="v" data-stat="checkins">—</div><div class="small mute">Đơn đã xác nhận</div></section>
+        <section class="card stat"><div class="l">Check-out hôm nay</div><div class="v" data-stat="checkouts">—</div><div class="small mute">Đơn dự kiến trả phòng</div></section>
+        <section class="card stat"><div class="l">Yêu cầu dịch vụ chờ</div><div class="v" data-stat="services">—</div><div class="small mute">Chờ phân công</div></section>
+        <section class="card stat"><div class="l">Phòng sẵn sàng</div><div class="v"><span data-stat="ready">—</span><span class="small mute"> / <span data-stat="room-total">—</span> phòng</span></div><div class="small mute">Theo trạng thái phòng</div></section>
+      </div>
+      <div class="grid g2">
+        <section class="card">
+          <h2>Khách đến hôm nay / Chờ check-in</h2>
+          <div class="tw"><table><thead><tr><th>Mã</th><th>Khách</th><th>Loại phòng</th><th></th></tr></thead><tbody data-arrival-rows><tr><td colspan="4">Đang tải…</td></tr></tbody></table></div>
+        </section>
+        <section class="card">
+          <h2>Yêu cầu dịch vụ chờ phân công</h2>
+          <div class="tw"><table><thead><tr><th>Mã</th><th>Dịch vụ</th><th>Phòng</th><th></th></tr></thead><tbody data-pending-service-rows><tr><td colspan="4">Đang tải…</td></tr></tbody></table></div>
+        </section>
+      </div>
+      <div class="notice mt" data-dashboard-message hidden></div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/service-manager.js?v=assignment-state-2"></script>
+  </body>
+</html>

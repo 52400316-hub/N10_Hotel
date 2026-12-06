@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Khai báo trước nhận phòng – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body data-role="customer" data-active="booking-history.html" data-page="pre-checkin">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1>Khai báo trước thông tin nhận phòng</h1>
+          <div class="mute">Khai báo trước cho lượt đặt phòng đã chọn: <b data-booking-code>Đang tải…</b></div>
+        </div>
+      </div>
+      <section class="card" style="max-width: 720px">
+        <div class="notice n-info">Khai báo trước giúp giảm thời gian tại quầy. Lễ tân vẫn kiểm tra giấy tờ và xác nhận check-in thực tế khi bạn đến.</div>
+        <div class="notice mt" data-precheckin-message hidden></div>
+        <form data-precheckin-form>
+          <div class="row">
+            <div class="f"><label for="precheckin-name">Họ và tên</label><input id="precheckin-name" name="full_name" type="text" maxlength="150" required /></div>
+            <div class="f"><label for="precheckin-birth">Ngày sinh</label><input id="precheckin-birth" name="date_of_birth" type="date" /></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="precheckin-nationality">Quốc tịch</label><input id="precheckin-nationality" name="nationality" type="text" maxlength="100" required /></div>
+            <div class="f"><label for="precheckin-id-type">Loại giấy tờ</label><select id="precheckin-id-type" name="identity_type" required><option value="CCCD">CCCD</option><option value="Hộ chiếu">Hộ chiếu</option></select></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="precheckin-id-number">Số giấy tờ</label><input id="precheckin-id-number" name="identity_number" type="text" maxlength="50" placeholder="Nhập số CCCD / hộ chiếu" required /></div>
+            <div class="f"><label for="precheckin-arrival">Giờ đến dự kiến</label><input id="precheckin-arrival" name="expected_arrival_time" type="time" required /></div>
+          </div>
+          <div class="f"><label for="precheckin-notes">Yêu cầu đặc biệt</label><textarea id="precheckin-notes" name="special_requests" rows="3" maxlength="1000" placeholder="Tầng cao, giường phụ..."></textarea></div>
+          <button class="btn" type="submit" data-precheckin-submit>Gửi khai báo</button>
+          <a class="btn ghost" href="booking-history.html" data-back-link>Quay lại</a>
+        </form>
+      </section>
+    </div>
+    <script src="../assets/app.js?v=auth-header-2?v=precheckin-shell-2"></script>
+    <script src="../assets/pre-checkin.js?v=precheckin-flow-1"></script>
+  </body>
+</html>

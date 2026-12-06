@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cập nhật yêu cầu – HotelUP</title>
+    <link rel="stylesheet" href="../assets/style.css?v=account-drawer-fix-4" />
+  </head>
+  <body data-role="service" data-active="task-update.html" data-page="task-update">
+    <div id="app">
+      <div class="pagehead">
+        <div>
+          <h1 data-request-title>Yêu cầu</h1>
+          <div class="mute" data-request-meta>Đang tải yêu cầu...</div>
+        </div>
+        <a class="btn ghost" href="tasks.html">Danh sách công việc</a>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h2>Chi tiết</h2>
+          <dl class="kv" data-request-detail></dl>
+        </div>
+        <div class="card" data-request-form hidden>
+          <h2>Cập nhật tiến độ</h2>
+          <div class="f">
+            <label>Trạng thái mới</label>
+            <p data-request-status></p>
+          </div>
+          <div class="f">
+            <label for="requestNotes">Ghi nhận kết quả</label>
+            <textarea id="requestNotes" data-request-notes rows="3" maxlength="1000"></textarea>
+          </div>
+          <button class="btn" type="button" data-update-request disabled>Cập nhật</button>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/app.js?v=account-drawer-fix-4"></script>
+    <script src="../assets/service-manager.js?v=hotelup-internal-1"></script>
+  </body>
+</html>
