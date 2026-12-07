@@ -87,3 +87,33 @@ Dùng cùng một đơn đặt phòng cho toàn bộ kịch bản. Để thao t�
 
 1. Đăng nhập bằng tài khoản **Quản trị viên**. Mở **Tài khoản nhân viên** để xem vai trò và trạng thái của các tài khoản nội bộ. [Mở danh sách tài khoản](http://localhost/hotel-ui/admin/accounts.html)
 2. Mở **Nhật ký thao tác**, nhập `le.tan@hotelup.vn` vào ô **Email người thao tác**, chọn ngày vừa chạy kịch bản và bấm **Lọc**. Đối chiếu các bản ghi nhận phòng, phân công, trả phòng và thanh toán. [Mở nhật ký thao tác](http://localhost/hotel-ui/admin/audit-logs.html)
+
+## Cấu trúc thư mục dự án
+
+```text
+hotel-ui/
+├── admin/
+├── assets/
+├── auth/
+├── backend/
+│   └── api/
+├── customer/
+├── database/
+│   └── hotelup_mysql.sql
+├── manager/
+├── reception/
+├── service/
+├── tests/
+│   └── unit_test.php
+└── index.html
+```
+
+## Kiểm thử tự động (Unit Test)
+
+Từ thư mục gốc `C:\xampp\htdocs\hotel-ui`, chạy lệnh sau.
+
+```powershell
+C:\xampp\php\php.exe tests/unit_test.php
+```
+
+Bộ kiểm thử gồm 24 ca theo mẫu AAA (Arrange – Act – Assert). Kết quả mong đợi là **24/24 ca đạt** (`PASS: 24 | FAIL: 0`). Bộ kiểm thử dùng dữ liệu giả lập trong bộ nhớ và không kết nối tới cơ sở dữ liệu `hotelup`, nên không làm thay đổi dữ liệu.
